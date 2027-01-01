@@ -99,6 +99,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Ant Design](https://ant.design) | Design system and React component library for enterprise apps | Figma / React | Free |
 | [Chakra UI](https://chakra-ui.com) | Accessible, themeable React component library | React | Free |
 | [Creative Tim](https://creativetim.com) | Bootstrap and Tailwind UI kits and admin dashboards | Web | Free / Paid |
+| [File For Freelance](https://freedl.pages.dev/) | Downloads library of design elements, templates, freeware and code | Web | Free / Paid |
 | [Fluent UI](https://fluent2.microsoft.design) | Microsoft's design system for web and native apps | Figma / React | Free |
 | [HeroUI](https://heroui.com) | Modern React UI component library | React | Free |
 | [Material Design 3](https://m3.material.io) | Google's open-source design system with official Figma kit | Figma / Web | Free |
